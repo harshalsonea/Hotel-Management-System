@@ -1,0 +1,8 @@
+Executed in Linux creation workspace
+- GCC C11 core (non-GUI) syntax check with test-only MySQL declarations: PASS.
+- Portable core_test (function-sections, unused database routines not linked): PASS.
+  Dates, nightly array, draft stack, signed charge ledger, FIFO queue, exact
+  decimal-rupee conversion and amenity input validation.
+- LeakSanitizer could not run in this environment; not a leak-test result.
+- Windows compilation/linking, native UI and integration with real MySQL 8.4
+  require local testing. Use live_test_plan.md. No production EXE is included.
